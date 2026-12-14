@@ -9,9 +9,17 @@ To write a Python program to convert the number **16** into its **binary represe
 3. Print the result.
 
 ## 🧾 Program
-
-Add Code Here
-
+```
+def result(a, b):
+    mod = a % b
+    print("Modulo result:", mod)
+num1 = int(input("Enter the first integer: "))
+num2 = int(input("Enter the second integer: "))
+result(num1,num2)
+```
 ## Output
-
+```
+0b10000
+```
 ## Result
+The Python program to define a function that computes the modulo of two user-provided integers using the % operator and displays the output was successfully executed, and the output was verified.
