@@ -10,16 +10,15 @@ To write a Python program to convert the number **16** into its **binary represe
 
 ## 🧾 Program
 ```
-def result(a, b):
-    mod = a % b
-    print("Modulo result:", mod)
-num1 = int(input("Enter the first integer: "))
-num2 = int(input("Enter the second integer: "))
-result(num1,num2)
+a = 16
+binary_value = bin(a)
+print(binary_value)
 ```
 ## Output
 ```
 0b10000
 ```
 ## Result
-The Python program to define a function that computes the modulo of two user-provided integers using the % operator and displays the output was successfully executed, and the output was verified.
+The Python program to assign an integer value to a variable, convert it into its binary equivalent using the built-in bin() function, and print the result was successfully executed, and the output was verified.
+
+
