@@ -20,10 +20,9 @@ num2 = int(input("Enter the second integer: "))
 result(num1,num2)
 ```
 ## Output
-```
-Enter the first integer: 17
-Enter the second integer: 5
-Modulo result: 2
-```
+
+<img width="1460" height="369" alt="{2ACC2A01-A6A0-4E4C-AFE3-E8BD1CB1DA39}" src="https://github.com/user-attachments/assets/cb45855c-29d7-43f2-8a28-162350b65ba1" />
+
+
 ## Result
 The Python program to define a function that computes the modulo of two user-provided integers using the % operator and displays the output was successfully executed, and the output was verified.
