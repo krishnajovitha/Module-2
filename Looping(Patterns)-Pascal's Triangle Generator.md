@@ -39,13 +39,9 @@ for n in range(rows):
 ```
 
 ## Sample Output
-```
-Enter the number of rows: 5
-     1 
-    1 1 
-   1 2 1 
-  1 3 3 1 
- 1 4 6 4 1
-```
+
+<img width="1449" height="469" alt="{79B78506-DAEB-46AC-B2CC-870C284CC141}" src="https://github.com/user-attachments/assets/558f9a1e-db8b-4fa7-b828-bba7d67af1a0" />
+
+
 ## Result
 Thus, the Python program to print Pascal’s Triangle was successfully executed, and the output was verified.
